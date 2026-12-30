@@ -1,9 +1,17 @@
 import type { Metadata } from 'next';
-import type { ReactNode, CSSProperties } from 'react';
-import { colors, radius, space } from '@circleup/design-tokens';
+import type { ReactNode } from 'react';
 import './globals.css';
-export const metadata: Metadata = { title: 'CircleUp', description: 'Personal, group and business coordination.' };
+
+const description = 'CircleUp brings people, plans and progress together for personal life, groups and business. Coordinate everyday responsibilities, shared activities and team projects.';
+export const metadata: Metadata = {
+  title: { default: 'CircleUp — Bring people, plans and progress together', template: '%s | CircleUp' },
+  description,
+  applicationName: 'CircleUp',
+  openGraph: { type: 'website', title: 'CircleUp — Bring people, plans and progress together', description, siteName: 'CircleUp' },
+  twitter: { card: 'summary_large_image', title: 'CircleUp — Bring people, plans and progress together', description },
+  // Remove only when the approved canonical domain, legal pages and launch gates are ready.
+  robots: { index: false, follow: false },
+};
 export default function RootLayout({ children }: { children: ReactNode }) {
-  const theme = { '--background': colors.background, '--surface': colors.surface, '--ink': colors.ink, '--muted': colors.muted, '--primary': colors.primary, '--primary-deep': colors.primaryDeep, '--accent': colors.accent, '--border': colors.border, '--radius': `${radius.lg}px`, '--gap': `${space.lg}px` } as CSSProperties;
-  return <html lang="en"><body style={theme}>{children}</body></html>;
+  return <html lang="en"><body>{children}</body></html>;
 }
