@@ -1,0 +1,11 @@
+{
+  "repository": "SmartNOVA-Technology/circleup-backend",
+  "commit": "0f45104491d17e73dbaa971744dc2ad6c7c925fe",
+  "path": "docs/contracts/circleup-api-v0.13.0.json",
+  "gitBlobSha": "28615f4b532206e8b376bc244b7fcbc6fd98fb80",
+  "version": "0.13.0",
+  "businessOperations": 159,
+  "livenessOperations": 2,
+  "customerBusinessOperations": 128,
+  "customerLivenessOperations": 2
+}
