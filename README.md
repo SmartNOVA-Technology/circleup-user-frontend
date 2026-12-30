@@ -65,3 +65,6 @@ workspace illustration is static sample content, not an authenticated product
 experience. External provider, attachment transport, lifecycle and production
 release gates remain unchanged. Further public routes and account access require
 separate review; the Expo mobile screen is not changed by this milestone.
+
+### Public homepage redesign
+See [CU-WEB-001 specification](docs/public-homepage-spec.md) for the approved Premium SaaS + Human-Centred direction, release boundaries and remaining integration gates. The homepage now uses a reusable public route-group layout and authentic editorial imagery representing individual life, group trips/get-togethers and teams.
