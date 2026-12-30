@@ -1,6 +1,23 @@
 {
-  "name": "@circleup/web", "version": "0.1.0", "private": true,
-  "scripts": { "dev": "next dev --port 3001", "build": "next build", "start": "next start --port 3001", "typecheck": "tsc --noEmit" },
-  "dependencies": { "@circleup/design-tokens": "0.1.0", "@circleup/api": "0.1.0", "next": "16.5.3", "react": "19.3.0", "react-dom": "19.3.0" },
-  "devDependencies": { "@types/react": "19.3.4", "@types/react-dom": "19.3.0" }
+  "name": "@circleup/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3001",
+    "build": "next build",
+    "start": "next start --port 3001",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@circleup/api": "0.1.0",
+    "@circleup/design-tokens": "0.1.0",
+    "lucide-react": "0.468.0",
+    "next": "16.5.3",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0"
+  }
 }

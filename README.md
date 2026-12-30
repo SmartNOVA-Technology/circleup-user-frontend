@@ -54,3 +54,14 @@ The welcome screen is explicitly a development preview, not a simulated authenti
 - CU-UF-006: moderation appeals, eligible privacy review UI only after activation approval, mobile deep-links/push plumbing, accessibility, cross-platform E2E and rollout review.
 
 The original CU-UF-005 cross-platform validation scope remains required; the additional separation here is a proposed sequencing update to account for implemented backend communications. The backend is always the authorization authority. Do not expose disabled files/privacy/account lifecycle, invent a global task endpoint or automatic promotion, or conflate collaboration with task-assignee powers.
+
+## CU-WEB-001: Public homepage
+
+The web root (`/`) presents CircleUp with a responsive public navigation, sample
+workspace illustration, personal/group/business use cases, core product features,
+a three-step workflow and accessible FAQ disclosure controls. All navigation links
+point to real in-page sections; there is no simulated registration or login. The
+workspace illustration is static sample content, not an authenticated product
+experience. External provider, attachment transport, lifecycle and production
+release gates remain unchanged. Further public routes and account access require
+separate review; the Expo mobile screen is not changed by this milestone.
