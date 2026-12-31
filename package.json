@@ -1,0 +1,22 @@
+{
+  "name": "circleup-user-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": ["web", "mobile", "packages/*"],
+  "engines": { "node": ">=22.23.2 <23 || >=24.3.0 <25" },
+  "scripts": {
+    "dev:web": "npm run dev -w @circleup/web",
+    "dev:mobile": "npm run start -w @circleup/mobile",
+    "generate:api": "openapi-typescript contracts/customer-api-v0.13.0.json -o packages/api/src/schema.d.ts",
+    "check:api": "openapi-typescript contracts/customer-api-v0.13.0.json -o packages/api/src/schema.d.ts --check",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "node --test tests/*.test.mjs",
+    "build:web": "npm run build -w @circleup/web",
+    "build:mobile": "npm run export -w @circleup/mobile"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "openapi-typescript": "7.13.0",
+    "typescript": "5.9.3"
+  }
+}
