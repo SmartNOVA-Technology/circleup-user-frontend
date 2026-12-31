@@ -100,7 +100,7 @@ export default function HomePage() {
 
     <section className="public-shell privacy-section" id="privacy-control">
       <div className="privacy-card">
-        <div className="privacy-copy"><span className="privacy-symbol"><ShieldCheck size={35} strokeWidth={1.65} aria-hidden="true"/></span><h2>Your space.<br/>Your people. <span>Your control.</span></h2><p>Coordination works better when everyone knows who has access and what they can do.</p></div>
+        <div className="privacy-copy"><span className="privacy-symbol"><ShieldCheck size={35} strokeWidth={1.65} aria-hidden="true"/></span><h2>Your space.<br/>Your people. <span>Your control.</span></h2><p>Coordination works better when everyone knows who has access and what they can do.</p><Link className="solution-text-link" href="/privacy-control">Explore privacy and control <ArrowRight size={17} aria-hidden="true"/></Link></div>
         <ul className="privacy-list">
           <li><LockKeyhole size={21} aria-hidden="true"/><div><strong>Private personal space</strong><p>Your personal workspace is separate from your shared circles.</p></div></li>
           <li><UsersRound size={21} aria-hidden="true"/><div><strong>Workspace-specific access</strong><p>Membership and roles determine who can view or manage shared work.</p></div></li>
