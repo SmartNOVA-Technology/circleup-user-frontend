@@ -130,7 +130,7 @@ export default function PrivacyPolicyPage() {
           <p>Some coordination and safety processes use rules, such as eligible time-based assistance decisions, notification handling and access checks. These are not a claim that the service performs automated profiling or decisions with legal or similarly significant effects. Any such processing, its impact, safeguards and applicable challenge rights require confirmation and appropriate notice before release.</p>
         </PolicySection>
         <PolicySection id="changes" title="Changes to this policy">
-          <p>The policy will be finalized and assigned an effective date before launch. Read our <Link href="/terms">draft Terms of Service</Link> for the proposed conditions of use. Material changes to an effective notice will be communicated through appropriate channels, and a separate consent request will be used when legally required.</p>
+          <p>The policy will be finalized and assigned an effective date before launch. Read our <Link href="/terms">draft Terms of Service</Link> for the proposed conditions of use and our <Link href="/acceptable-use">draft Acceptable Use Policy</Link> for conduct and safety expectations. Material changes to an effective notice will be communicated through appropriate channels, and a separate consent request will be used when legally required.</p>
         </PolicySection>
         <PolicySection id="contact-privacy" title="Contact and complaints">
           <p>For privacy questions, concerns or requests about your personal information, contact SmartNOVA Vertex Technologies Limited:</p>
