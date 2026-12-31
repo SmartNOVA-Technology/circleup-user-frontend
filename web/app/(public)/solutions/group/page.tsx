@@ -9,8 +9,8 @@ const title = 'Group Solutions — Plan meaningful moments together';
 const description = 'Coordinate trips, get-togethers, family responsibilities and community activities with CircleUp group workspaces, invitations, shared plans, tasks, collaboration and progress.';
 export const metadata: Metadata = {
   title, description,
-  openGraph: { type: 'website', title, description, siteName: 'CircleUp' },
-  twitter: { card: 'summary_large_image', title, description },
+  openGraph: { type: 'website', title, description, siteName: 'CircleUp', images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'People coming together to coordinate plans' }] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image.jpg'] },
 };
 
 const useCases = [

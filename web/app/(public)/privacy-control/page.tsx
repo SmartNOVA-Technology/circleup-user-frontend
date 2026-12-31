@@ -8,8 +8,8 @@ const title = 'Privacy and Control — Your space, your boundaries';
 const description = 'Understand how CircleUp keeps personal and shared workspaces separate, uses membership and role-based permissions, respects private conversation consent and supports account controls.';
 export const metadata: Metadata = {
   title, description,
-  openGraph: { type: 'website', title, description, siteName: 'CircleUp' },
-  twitter: { card: 'summary_large_image', title, description },
+  openGraph: { type: 'website', title, description, siteName: 'CircleUp', images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'People coming together to coordinate plans' }] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image.jpg'] },
 };
 
 const topics = [

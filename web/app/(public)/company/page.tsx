@@ -9,8 +9,8 @@ const title = 'About CircleUp — Built for the way people come together';
 const description = 'Meet CircleUp, a coordination platform by SmartNOVA Vertex Technologies Limited. Learn our purpose, product direction and principles for personal, group and business coordination.';
 export const metadata: Metadata = {
   title, description,
-  openGraph: { type: 'website', title, description, siteName: 'CircleUp' },
-  twitter: { card: 'summary_large_image', title, description },
+  openGraph: { type: 'website', title, description, siteName: 'CircleUp', images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'People coming together to coordinate plans' }] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image.jpg'] },
 };
 
 const circles = [

@@ -3,7 +3,10 @@ import type { ReactNode } from 'react';
 import './globals.css';
 
 const description = 'CircleUp brings people, plans and progress together for personal life, groups and business. Coordinate everyday responsibilities, shared activities and team projects.';
+const previewHost = process.env.VERCEL_URL;
+const previewBase = previewHost && /^[a-z0-9.-]+\.vercel\.app$/i.test(previewHost) ? new URL(`https://${previewHost}`) : undefined;
 export const metadata: Metadata = {
+  ...(previewBase ? { metadataBase: previewBase } : {}),
   title: { default: 'CircleUp — Bring people, plans and progress together', template: '%s | CircleUp' },
   description,
   applicationName: 'CircleUp',
