@@ -3,7 +3,7 @@ import { Wordmark } from './brand';
 const footerGroups = [
   { title: 'Product', links: [{ label: 'Features', href: '/features' }, { label: 'How it works', href: '/how-it-works' }] },
   { title: 'Solutions', links: [{ label: 'Personal', href: '/solutions/personal' }, { label: 'Group', href: '/solutions/group' }, { label: 'Business', href: '/solutions/business' }] },
-  { title: 'Resources', links: [{ label: 'FAQs', href: '/#faq' }, { label: 'Privacy and control', href: '/#privacy-control' }] },
+  { title: 'Resources', links: [{ label: 'FAQs', href: '/faq' }, { label: 'Privacy and control', href: '/#privacy-control' }] },
 ];
 export function PublicFooter() {
   return <footer className="public-footer" id="company">

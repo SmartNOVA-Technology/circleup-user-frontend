@@ -110,7 +110,7 @@ export default function HomePage() {
     </section>
 
     <section className="public-shell faq-section" id="faq">
-      <div className="faq-heading"><p className="eyebrow">FAQs</p><h2>Good questions.<br/><span>Clear answers.</span></h2><p>A little more about coordinating life and work with CircleUp.</p></div>
+      <div className="faq-heading"><p className="eyebrow">FAQs</p><h2>Good questions.<br/><span>Clear answers.</span></h2><p>A little more about coordinating life and work with CircleUp.</p><Link className="solution-text-link" href="/faq">Browse all FAQs <ArrowRight size={17} aria-hidden="true"/></Link></div>
       <div className="faq-list">{questions.map(({title,copy}) => <details key={title}><summary>{title}<ChevronDown size={20} aria-hidden="true"/></summary><p>{copy}</p></details>)}</div>
     </section>
 

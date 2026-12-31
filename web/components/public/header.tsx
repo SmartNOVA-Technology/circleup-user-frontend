@@ -7,7 +7,7 @@ import { Wordmark } from './brand';
 const groups = [
   { label: 'Product', links: [{ label: 'Features', href: '/features' }, { label: 'How it works', href: '/how-it-works' }] },
   { label: 'Solutions', links: [{ label: 'Personal', href: '/solutions/personal' }, { label: 'Group', href: '/solutions/group' }, { label: 'Business', href: '/solutions/business' }] },
-  { label: 'Resources', links: [{ label: 'FAQs', href: '/#faq' }, { label: 'Privacy and control', href: '/#privacy-control' }] },
+  { label: 'Resources', links: [{ label: 'FAQs', href: '/faq' }, { label: 'Privacy and control', href: '/#privacy-control' }] },
 ] as const;
 export function PublicHeader() {
   const [active, setActive] = useState<string | null>(null);
