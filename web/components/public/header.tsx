@@ -37,7 +37,7 @@ export function PublicHeader() {
             {group.links.map(link => <a key={link.href} href={link.href} onClick={close}>{link.label}</a>)}
           </div>
         </div>)}
-        <a className="nav-trigger" href="/#company" onClick={close}>Company</a>
+        <a className="nav-trigger" href="/company" onClick={close}>Company</a>
       </nav>
       {/* Account actions will appear here only once their real routes are implemented. */}
       <div className="nav-actions"><a className="button button-primary button-compact" href="/how-it-works" onClick={close}>How it works <ArrowUpRight size={17} aria-hidden="true"/></a></div>
@@ -45,7 +45,7 @@ export function PublicHeader() {
     </div>
     <nav className="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation" hidden={!mobile}>
       {groups.map(group => <div className="mobile-nav-group" key={group.label}><p>{group.label}</p>{group.links.map(link => <a key={link.href} href={link.href} onClick={close}>{link.label}</a>)}</div>)}
-      <a href="/#company" onClick={close}>Company</a>
+      <a href="/company" onClick={close}>Company</a>
     </nav>
   </header>;
 }
