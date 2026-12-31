@@ -1,0 +1,7 @@
+# CU-WEB-008 — Privacy and Control
+Route: `/privacy-control`. Public product explanation, distinct from the future formal Privacy Policy.
+- Premium SaaS + Human-Centred hero with original optimized photography; anchored workspace boundaries, scoped roles, conversation consent and account controls; lifecycle explanation, accessible FAQ and contextual links to implemented public pages.
+- Customer contract v0.13.0: private personal workspace, active workspace-specific membership, email-bound invitation acceptance, OWNER/ADMIN/MEMBER roles, owner-only role/transfer actions and recipient consent, task assignment and assistance, private conversation request acceptance/decline, blocking and message reporting, recipient-owned notification preferences, profile and email verification/recovery, current/all-session sign-out and eligible lifecycle/restore.
+- Normal private conversation access and separate case-specific report review distinguished. No blanket anonymity, encryption, compliance, zero-retention, export, permanent-erasure or account-deactivation availability claims; synthetic-only privacy review intake is not promoted.
+- Header/footer Resources and contextual privacy sections on Homepage, Features, How It Works, Personal, Group, Business and FAQ link to this route. Existing homepage anchor remains valid.
+- No live account-setting controls or unimplemented support links. Route inherits prelaunch noindex/nofollow; formal Privacy Policy, privacy operations and launch readiness remain distinct milestones.
