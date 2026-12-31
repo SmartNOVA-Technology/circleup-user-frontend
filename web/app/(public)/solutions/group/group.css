@@ -1,5 +1,5 @@
 .group-solution .solution-hero h1{text-wrap:balance}
-.group-solution .solution-label{color:#306b54}
+.group-solution .solution-label{color:light-dark(#306b54,#87d5b0)}
 .group-photo-pair{display:grid;gap:17px;min-width:0}
 .group-photo-pair .solution-editorial-photo>img{aspect-ratio:2.12;object-position:center 48%}
 .group-photo-pair .solution-editorial-photo figcaption{padding:15px 21px}

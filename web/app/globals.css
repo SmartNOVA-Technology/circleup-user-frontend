@@ -7,3 +7,8 @@ h1, h2, h3, p, figure { margin: 0; }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #7864db; outline-offset: 4px; }
 [hidden] { display: none !important; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+:root{color-scheme:light dark}
+:root[data-public-theme="light"]{color-scheme:light}
+:root[data-public-theme="dark"]{color-scheme:dark}
+body{background:light-dark(#fff,#1b1929);color:light-dark(#211b38,#f2edf9)}

@@ -1,6 +1,6 @@
 .business-solution .solution-hero h1{text-wrap:balance}
-.business-solution .solution-label{color:#85590f}
+.business-solution .solution-label{color:light-dark(#85590f,#f3c27e)}
 .business-editorial .solution-editorial-photo>img{object-position:center 48%}
 .business-solution .solution-related-card[data-tone=personal] .solution-related-icon{background:var(--lavender);color:var(--primary)}
-.business-solution .solution-related-card[data-tone=group] .solution-related-icon{background:#e8f6ee;color:#306b54}
+.business-solution .solution-related-card[data-tone=group] .solution-related-icon{background:light-dark(#e8f6ee,#18382c);color:light-dark(#306b54,#87d5b0)}
 @media(max-width:820px){.business-editorial .solution-editorial-photo{order:2}}
