@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Wordmark } from './brand';
 
 const groups = [
-  { label: 'Product', links: [{ label: 'Features', href: '/#features' }, { label: 'How it works', href: '/#how-it-works' }] },
+  { label: 'Product', links: [{ label: 'Features', href: '/features' }, { label: 'How it works', href: '/#how-it-works' }] },
   { label: 'Solutions', links: [{ label: 'Personal', href: '/#personal' }, { label: 'Group', href: '/#group' }, { label: 'Business', href: '/#business' }] },
   { label: 'Resources', links: [{ label: 'FAQs', href: '/#faq' }, { label: 'Privacy and control', href: '/#privacy-control' }] },
 ] as const;

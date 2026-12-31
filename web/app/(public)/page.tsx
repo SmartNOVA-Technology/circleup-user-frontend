@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Bell, BriefcaseBusiness, CalendarCheck, Check, ChevronDown, CircleCheckBig, ClipboardList, HandHelping, LayoutGrid, LockKeyhole, MessageCircle, MessagesSquare, ShieldCheck, UserRound, UsersRound } from 'lucide-react';
 
 const workspaces = [
@@ -87,6 +88,7 @@ export default function HomePage() {
     <section className="public-shell features-section" id="features">
       <div className="section-heading feature-heading"><div><p className="eyebrow">The coordination toolkit</p><h2>Everything connects to the <span>plan.</span></h2></div><p>Not another place for disconnected tasks or conversations. CircleUp connects the people, the work and the progress that make a plan possible.</p></div>
       <div className="feature-grid">{features.map(({icon: Icon, title, copy}) => <article className="feature" key={title}><span className="feature-icon"><Icon size={24} strokeWidth={1.7} aria-hidden="true"/></span><h3>{title}</h3><p>{copy}</p></article>)}</div>
+      <div className="features-more"><Link className="button button-secondary" href="/features">Explore all product features <ArrowRight size={19} aria-hidden="true"/></Link></div>
     </section>
 
     <section className="how-section" id="how-it-works">
