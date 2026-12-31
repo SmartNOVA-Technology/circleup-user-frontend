@@ -1,7 +1,7 @@
 import { Wordmark } from './brand';
 
 const footerGroups = [
-  { title: 'Product', links: [{ label: 'Features', href: '/features' }, { label: 'How it works', href: '/#how-it-works' }] },
+  { title: 'Product', links: [{ label: 'Features', href: '/features' }, { label: 'How it works', href: '/how-it-works' }] },
   { title: 'Solutions', links: [{ label: 'Personal', href: '/#personal' }, { label: 'Group', href: '/#group' }, { label: 'Business', href: '/#business' }] },
   { title: 'Resources', links: [{ label: 'FAQs', href: '/#faq' }, { label: 'Privacy and control', href: '/#privacy-control' }] },
 ];

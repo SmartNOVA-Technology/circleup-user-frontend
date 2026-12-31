@@ -45,7 +45,7 @@ export default function HomePage() {
         <p>From a weekend trip with friends to the next big business project, CircleUp helps you coordinate what matters, with the people who matter.</p>
         <div className="hero-actions">
           <a className="button button-primary" href="#workspaces">Find your circle <ArrowRight size={20} aria-hidden="true"/></a>
-          <a className="button button-secondary" href="#how-it-works">See how it works</a>
+          <Link className="button button-secondary" href="/how-it-works">See how it works</Link>
         </div>
         <div className="hero-circles"><span><UserRound size={16} aria-hidden="true"/> Personal</span><span><UsersRound size={16} aria-hidden="true"/> Groups</span><span><BriefcaseBusiness size={16} aria-hidden="true"/> Businesses</span></div>
       </div>
@@ -93,7 +93,7 @@ export default function HomePage() {
 
     <section className="how-section" id="how-it-works">
       <div className="public-shell how-layout">
-        <div className="how-intro"><p className="eyebrow">How it works</p><h2>From “let’s do this”<br/> to <span>getting it done.</span></h2><p>Whether it’s a trip, a gathering or a product launch, the process stays simple.</p><div className="how-quote"><ArrowDownRight size={24} aria-hidden="true"/><span>One shared goal.<br/><strong>Clear responsibilities.</strong></span></div></div>
+        <div className="how-intro"><p className="eyebrow">How it works</p><h2>From “let’s do this”<br/> to <span>getting it done.</span></h2><p>Whether it’s a trip, a gathering or a product launch, the process stays simple.</p><div className="how-quote"><ArrowDownRight size={24} aria-hidden="true"/><span>One shared goal.<br/><strong>Clear responsibilities.</strong></span></div><Link className="button button-white home-journey-link" href="/how-it-works">See the full journey <ArrowRight size={19} aria-hidden="true"/></Link></div>
         <ol className="steps">{steps.map(({icon: Icon,title,copy},index) => <li key={title}><div className="step-index">{String(index+1).padStart(2,'0')}</div><div className="step-icon"><Icon size={24} aria-hidden="true"/></div><div><h3>{title}</h3><p>{copy}</p></div></li>)}</ol>
       </div>
     </section>

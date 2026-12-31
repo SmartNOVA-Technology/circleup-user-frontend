@@ -62,7 +62,7 @@ export default function FeaturesPage() {
         <nav className="product-breadcrumb" aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Features</span></nav>
         <h1 id="product-title">More than a checklist.<br/><span>Better together.</span></h1>
         <p>Everything you need to turn a shared idea into a clear plan — from the first conversation to the work that gets it done.</p>
-        <div className="hero-actions"><a className="button button-primary" href="#organize">Explore features <ArrowDown size={19} aria-hidden="true"/></a><Link className="button button-secondary" href="/#how-it-works">See how it works</Link></div>
+        <div className="hero-actions"><a className="button button-primary" href="#organize">Explore features <ArrowDown size={19} aria-hidden="true"/></a><Link className="button button-secondary" href="/how-it-works">See how it works</Link></div>
       </div>
       <figure className="product-hero-image"><Image src="/images/business-team.webp" alt="A team collaborating around a table in a bright shared office" width={960} height={640} sizes="(max-width: 820px) 100vw, 48vw" preload/><figcaption><span className="photo-icon"><UsersRound size={22} aria-hidden="true"/></span><div><strong>Clarity for everyone involved.</strong><small>Different people. One shared purpose.</small></div></figcaption></figure>
     </section>
