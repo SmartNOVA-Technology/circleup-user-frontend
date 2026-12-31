@@ -57,7 +57,7 @@ const journey = [
 
 const scenarios = [
   { label: 'Personal', icon: UserRound, title: 'A routine that works for you.', copy: 'Plan your week, organize errands and work toward personal goals.', image: '/images/personal-planning.webp', alt: 'A woman organizing her personal plans in a notebook at home', href: '/solutions/personal' },
-  { label: 'Group', icon: UsersRound, title: 'A get-together everyone enjoys.', copy: 'Coordinate trips, celebrations, meetups and shared family responsibilities.', image: '/images/trip-planning.webp', alt: 'Friends planning a trip together with a laptop and travel map', href: '/#group' },
+  { label: 'Group', icon: UsersRound, title: 'A get-together everyone enjoys.', copy: 'Coordinate trips, celebrations, meetups and shared family responsibilities.', image: '/images/trip-planning.webp', alt: 'Friends planning a trip together with a laptop and travel map', href: '/solutions/group' },
   { label: 'Business', icon: BriefcaseBusiness, title: 'A team moving toward one goal.', copy: 'Align responsibilities across projects, operations and launches.', image: '/images/business-team.webp', alt: 'A business team working together at a table', href: '/#business' },
 ] as const;
 

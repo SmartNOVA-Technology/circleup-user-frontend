@@ -22,7 +22,7 @@ const sections = [
 
 const workspaceTypes = [
   { icon: UserRound, name: 'Personal', copy: 'Your own private space for goals, routines and everyday commitments.', href: '/solutions/personal', tone: 'purple' },
-  { icon: UsersRound, name: 'Group', copy: 'Shared plans for friends, families, communities and get-togethers.', href: '/#group', tone: 'green' },
+  { icon: UsersRound, name: 'Group', copy: 'Shared plans for friends, families, communities and get-togethers.', href: '/solutions/group', tone: 'green' },
   { icon: BriefcaseBusiness, name: 'Business', copy: 'Coordinate team projects, responsibilities and day-to-day operations.', href: '/#business', tone: 'gold' },
 ] as const;
 
