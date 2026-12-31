@@ -13,5 +13,5 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 export default function RootLayout({ children }: { children: ReactNode }) {
-  return <html lang="en"><body>{children}</body></html>;
+  return <html lang="en" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('circleup-theme');if(t==='light'||t==='dark')document.documentElement.dataset.publicTheme=t}catch{}" }}/></head><body>{children}</body></html>;
 }
