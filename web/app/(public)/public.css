@@ -146,3 +146,5 @@
 .solution-breadcrumb a:hover,.solution-text-link:hover{text-decoration:underline;text-underline-offset:3px}
 .solution-breadcrumb [aria-current]{color:var(--primary)}
 .solution-text-link{display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:720;color:var(--primary);margin-top:21px;min-height:44px}
+
+.footer-about-link{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;color:var(--primary);font-size:14px;font-weight:700}.footer-about-link:hover{text-decoration:underline;text-underline-offset:3px}

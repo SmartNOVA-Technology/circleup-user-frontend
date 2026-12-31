@@ -12,6 +12,7 @@ export function PublicFooter() {
         <a className="brand-link" href="/" aria-label="CircleUp home"><Wordmark/></a>
         <p>Bring people, plans and progress together.</p>
         <span className="footer-company">A product of SmartNOVA Vertex Technologies Limited.</span>
+        <a className="footer-about-link" href="/company">About CircleUp</a>
       </div>
       {footerGroups.map(group => <nav aria-label={`Footer ${group.title.toLowerCase()}`} key={group.title} className="footer-links"><h2>{group.title}</h2>{group.links.map(link => <a href={link.href} key={link.href}>{link.label}</a>)}</nav>)}
     </div>
