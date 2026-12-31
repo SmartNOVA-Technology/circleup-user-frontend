@@ -79,7 +79,7 @@ export default function HomePage() {
         <div className="workspace-grid">
           {workspaces.map(({icon: Icon, ...w}) => <article className="workspace-card" id={w.id} key={w.id}>
             <div className="workspace-image"><Image src={w.image} alt={w.alt} width={960} height={640} sizes="(max-width: 820px) 100vw, 33vw" /></div>
-            <div className="workspace-body"><div className="workspace-label"><Icon size={19} aria-hidden="true"/>{w.label}</div><h3>{w.title}</h3><p>{w.description}</p><div className="workspace-examples">{w.examples}</div></div>
+            <div className="workspace-body"><div className="workspace-label"><Icon size={19} aria-hidden="true"/>{w.label}</div><h3>{w.title}</h3><p>{w.description}</p><div className="workspace-examples">{w.examples}</div>{w.id === 'personal' && <Link className="workspace-solution-link" href="/solutions/personal">Explore personal solutions <ArrowRight size={17} aria-hidden="true"/></Link>}</div>
           </article>)}
         </div>
       </div>
