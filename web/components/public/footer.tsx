@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { Wordmark } from './brand';
 
 const footerGroups = [
@@ -9,12 +10,12 @@ export function PublicFooter() {
   return <footer className="public-footer" id="company">
     <div className="public-shell footer-grid">
       <div className="footer-brand">
-        <a className="brand-link" href="/" aria-label="CircleUp home"><Wordmark/></a>
+        <Link className="brand-link" href="/" aria-label="CircleUp home"><Wordmark/></Link>
         <p>Bring people, plans and progress together.</p>
         <span className="footer-company">A product of SmartNOVA Vertex Technologies Limited.</span>
-        <a className="footer-about-link" href="/company">About CircleUp</a>
+        <Link className="footer-about-link" href="/company">About CircleUp</Link>
       </div>
-      {footerGroups.map(group => <nav aria-label={`Footer ${group.title.toLowerCase()}`} key={group.title} className="footer-links"><h2>{group.title}</h2>{group.links.map(link => <a href={link.href} key={link.href}>{link.label}</a>)}</nav>)}
+      {footerGroups.map(group => <nav aria-label={`Footer ${group.title.toLowerCase()}`} key={group.title} className="footer-links"><h2>{group.title}</h2>{group.links.map(link => <Link href={link.href} key={link.href}>{link.label}</Link>)}</nav>)}
     </div>
     <div className="public-shell footer-bottom"><span>© {new Date().getFullYear()} SmartNOVA Vertex Technologies Limited.</span><span>Made for life and work, together.</span></div>
   </footer>;

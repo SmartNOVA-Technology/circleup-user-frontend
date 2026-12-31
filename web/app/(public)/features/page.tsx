@@ -8,8 +8,8 @@ const title = 'Product features — Coordinate life and work';
 const description = 'Explore CircleUp’s workspaces, plans, tasks, collaboration, assistance, conversations, files, progress and notifications for personal, group and business coordination.';
 export const metadata: Metadata = {
   title, description,
-  openGraph: { type: 'website', title, description, siteName: 'CircleUp' },
-  twitter: { card: 'summary_large_image', title, description },
+  openGraph: { type: 'website', title, description, siteName: 'CircleUp', images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'People coming together to coordinate plans' }] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image.jpg'] },
 };
 
 const sections = [

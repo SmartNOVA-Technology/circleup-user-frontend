@@ -8,8 +8,8 @@ const description = 'Read the draft CircleUp Privacy Policy, including what pers
 export const metadata: Metadata = {
   title, description,
   robots: { index: false, follow: false },
-  openGraph: { type: 'website', title, description, siteName: 'CircleUp' },
-  twitter: { card: 'summary', title, description },
+  openGraph: { type: 'website', title, description, siteName: 'CircleUp', images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'People coming together to coordinate plans' }] },
+  twitter: { card: 'summary', title, description, images: ['/opengraph-image.jpg'] },
 };
 
 const sections = [

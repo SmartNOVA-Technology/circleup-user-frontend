@@ -8,8 +8,8 @@ const title = 'How it works — From ideas to shared progress';
 const description = 'Learn how CircleUp connects accounts, workspaces, plans, task ownership, collaboration and progress in five steps, for personal life, groups and businesses.';
 export const metadata: Metadata = {
   title, description,
-  openGraph: { type: 'website', title, description, siteName: 'CircleUp' },
-  twitter: { card: 'summary_large_image', title, description },
+  openGraph: { type: 'website', title, description, siteName: 'CircleUp', images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'People coming together to coordinate plans' }] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image.jpg'] },
 };
 
 const journey = [

@@ -6,7 +6,7 @@ import './contact.css';
 
 const title = 'Contact us — Let’s talk about CircleUp';
 const description = 'Contact SmartNOVA Vertex Technologies Limited about CircleUp, find answers to product questions, and learn how to get help with personal, group and business coordination.';
-export const metadata: Metadata = { title, description, openGraph: { type: 'website', title, description, siteName: 'CircleUp' }, twitter: { card: 'summary_large_image', title, description } };
+export const metadata: Metadata = { title, description, openGraph: { type: 'website', title, description, siteName: 'CircleUp', images: [{ url: '/opengraph-image.jpg', width: 1200, height: 630, alt: 'People coming together to coordinate plans' }] }, twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image.jpg'] } };
 
 const email = 'smartnovavertextechnologies@gmail.com';
 const mail = (subject: string) => `mailto:${email}?subject=${encodeURIComponent(subject)}`;

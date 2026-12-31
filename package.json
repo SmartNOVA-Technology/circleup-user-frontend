@@ -2,8 +2,14 @@
   "name": "circleup-user-frontend",
   "version": "0.1.0",
   "private": true,
-  "workspaces": ["web", "mobile", "packages/*"],
-  "engines": { "node": ">=22.23.2 <23 || >=24.3.0 <25" },
+  "workspaces": [
+    "web",
+    "mobile",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.23.2 <23 || >=24.3.0 <25"
+  },
   "scripts": {
     "dev:web": "npm run dev -w @circleup/web",
     "dev:mobile": "npm run start -w @circleup/mobile",
@@ -12,7 +18,8 @@
     "typecheck": "npm run typecheck --workspaces --if-present",
     "test": "node --test tests/*.test.mjs",
     "build:web": "npm run build -w @circleup/web",
-    "build:mobile": "npm run export -w @circleup/mobile"
+    "build:mobile": "npm run export -w @circleup/mobile",
+    "check:public": "node scripts/check-public-build.mjs"
   },
   "devDependencies": {
     "@types/node": "22.20.8",

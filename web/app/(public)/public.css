@@ -163,3 +163,17 @@ html[data-public-theme="dark"] .theme-toggle .theme-sun{display:block}
 @media(max-width:900px){.nav-end{gap:8px}.desktop-nav{gap:15px}.nav-inner{gap:15px}}
 @media(max-width:820px){.nav-inner{gap:8px}}
 @media(max-width:360px){.nav-end{gap:6px}.theme-toggle,.mobile-toggle{width:44px;height:44px}.brand-wordmark{font-size:24px}}
+
+/* Review-stage notice and recoverable public errors. */
+.public-preview-notice{background:var(--surface-tint);border-bottom:1px solid var(--border);color:var(--muted);font-size:13px;font-weight:600;line-height:1.5}
+.public-preview-notice .public-shell{padding-block:10px;text-align:center}
+.public-recovery{padding-block:100px 115px;min-height:410px;max-width:760px}
+.public-recovery-icon{display:grid;place-items:center;background:var(--lavender);color:var(--primary);width:70px;height:70px;border-radius:18px;margin-bottom:22px}
+.public-recovery h1{font-size:clamp(45px,5.7vw,72px);line-height:1.06;letter-spacing:-.06em;font-weight:790}
+.public-recovery h1 span{color:var(--primary)}
+.public-recovery>p:not(.eyebrow){font-size:17px;line-height:1.75;color:var(--muted);margin-top:18px;max-width:600px}
+.public-recovery .solution-text-link{margin-top:0}
+.public-recovery button{cursor:pointer}
+.nav-trigger[aria-current=page],.nav-dropdown a[aria-current=page],.mobile-nav a[aria-current=page]{color:var(--primary);font-weight:750}
+.nav-dropdown a[aria-current=page]{background:var(--lavender)}
+@media(max-width:480px){.public-recovery{padding-block:55px 70px;min-height:320px}.public-preview-notice{font-size:12px}}
