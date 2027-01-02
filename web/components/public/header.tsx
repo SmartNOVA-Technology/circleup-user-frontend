@@ -44,13 +44,13 @@ export function PublicHeader() {
         </div>)}
         <Link className="nav-trigger" href="/company" aria-current={current("/company")} onClick={close}>Company</Link>
       </nav>
-      {/* Account actions will appear here only once their real routes are implemented. */}
-      <div className="nav-end"><ThemeToggle/><div className="nav-actions"><Link className="button button-primary button-compact" href="/how-it-works" aria-current={current("/how-it-works")} onClick={close}>How it works <ArrowUpRight size={17} aria-hidden="true"/></Link></div>
+      <div className="nav-end"><ThemeToggle/><div className="nav-actions"><Link className="nav-login" href="/login" onClick={close}>Login</Link><Link className="button button-primary button-compact" href="/register" onClick={close}>Get started <ArrowUpRight size={17} aria-hidden="true"/></Link></div>
       <button type="button" ref={mobileButton} className="mobile-toggle" aria-label={mobile ? 'Close navigation' : 'Open navigation'} aria-controls="mobile-navigation" aria-expanded={mobile} onClick={() => { setActive(null); setMobile(value => !value); }}>{mobile ? <X size={25} aria-hidden="true"/> : <Menu size={25} aria-hidden="true"/>}</button></div>
     </div>
     <nav className="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation" hidden={!mobile}>
       {groups.map(group => <div className="mobile-nav-group" key={group.label}><p>{group.label}</p>{group.links.map(link => <Link key={link.href} href={link.href} aria-current={current(link.href)} onClick={close}>{link.label}</Link>)}</div>)}
       <Link href="/company" aria-current={current("/company")} onClick={close}>Company</Link>
+      <div className="mobile-auth-actions"><Link className="button button-secondary button-compact" href="/login" onClick={close}>Login</Link><Link className="button button-primary button-compact" href="/register" onClick={close}>Get started <ArrowUpRight size={17} aria-hidden="true"/></Link></div>
     </nav>
   </header>;
 }

@@ -51,3 +51,5 @@ Audited the merged public web information architecture, using the premium SaaS +
 - Confirm canonical domain, launch approval, sitemap and search indexing policy before removing crawl/metadata guards.
 - Independent cross-browser (Safari/Firefox), assistive technology, full WCAG audit, production CDN/field performance and monitoring remain unverified. Local Chromium checks do not certify accessibility or operational readiness.
 - Error boundary implementations are built but not fault-injected in production. Baseline CSP is intentionally not a comprehensive strict CSP; reassess security and monitoring when authentication and private data arrive.
+
+> CU-AUTH-001 supersedes the review banner and deferred account navigation; see [authentication architecture](authentication-architecture.md). The indexing and legal gates remain.

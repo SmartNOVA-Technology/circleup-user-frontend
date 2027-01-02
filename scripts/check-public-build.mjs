@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { setTimeout as sleep } from 'node:timers/promises';
 
 const routes = ['/', '/features', '/how-it-works', '/solutions/personal', '/solutions/group', '/solutions/business', '/faq', '/privacy-control', '/company', '/contact', '/privacy-policy', '/terms', '/acceptable-use'];
+const authRoutes = ['/login', '/register', '/forgot-password', '/verify-email', '/reset-password'];
 const legal = new Set(['/privacy-policy', '/terms', '/acceptable-use']);
 const web = fileURLToPath(new URL('../web/', import.meta.url));
 const require = createRequire(import.meta.url);
@@ -60,7 +61,9 @@ try {
     assert.equal((html.match(/<main\b/gi) ?? []).length, 1, path);
     assert.match(html, /<main[^>]+id="main-content"/);
     assert.match(html, /href="#main-content"/);
-    assert.match(html, /CircleUp is in development/);
+    assert.doesNotMatch(html, /CircleUp is in development/);
+    assert.match(html, /href="\/login"/);
+    assert.match(html, /href="\/register"/);
     if (legal.has(path)) assert.match(html, /Not yet in effect/, path);
     const ids = new Set(extract(html, '[a-z][a-z0-9-]*', 'id'));
     const anchors = extract(html, 'a', 'href').map(decode);
@@ -84,9 +87,27 @@ try {
     if (!href.startsWith('/') && !href.startsWith('#')) continue;
     const target = new URL(href, origin+path);
     if (target.origin !== origin) continue;
+    if (authRoutes.includes(target.pathname) && !target.hash) continue;
     assert(documents.has(target.pathname), `Broken route: ${path} -> ${href}`);
     if (target.hash) assert(documents.get(target.pathname).ids.has(decodeURIComponent(target.hash.slice(1))), `Broken anchor: ${path} -> ${href}`);
   }
+  for (const path of authRoutes) {
+    const response = await request(path);
+    assert.equal(response.status, 200, path);
+    assert.equal(response.headers.get('referrer-policy'), 'no-referrer', path);
+    assert.match(response.headers.get('cache-control') ?? '', /private|no-store/, path);
+    assert.equal(response.headers.get('x-robots-tag'), 'noindex, nofollow', path);
+    const html = stripScripts(await response.text());
+    assert.equal((html.match(/<h1\b/gi) ?? []).length, 1, path);
+    assert.match(html, /<main[^>]+id="main-content"/);
+    assert.match(html, /href="#main-content"/);
+    assert.doesNotMatch(html, /CircleUp is in development/);
+    if (path !== '/reset-password') assert.match(html, /<form\b/);
+    console.log('PASS '+path+' — authentication route, privacy headers and layout');
+  }
+  const account = await request('/account');
+  assert.equal(account.status, 307);
+  assert.equal(account.headers.get('location'), '/login');
   const social = await request('/opengraph-image.jpg'); assert.equal(social.status, 200); assert.match(social.headers.get('content-type') ?? '', /image\/jpeg/);
   const icon = await request('/icon.png'); assert.equal(icon.status, 200); assert.match(icon.headers.get('content-type') ?? '', /image\/png/);
   const robots = await request('/robots.txt'); assert.equal(robots.status, 200); assert.match(await robots.text(), /Disallow: \/(?:\r?\n|$)/i);
