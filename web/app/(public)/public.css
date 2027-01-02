@@ -165,8 +165,6 @@ html[data-public-theme="dark"] .theme-toggle .theme-sun{display:block}
 @media(max-width:360px){.nav-end{gap:6px}.theme-toggle,.mobile-toggle{width:44px;height:44px}.brand-wordmark{font-size:24px}}
 
 /* Review-stage notice and recoverable public errors. */
-.public-preview-notice{background:var(--surface-tint);border-bottom:1px solid var(--border);color:var(--muted);font-size:13px;font-weight:600;line-height:1.5}
-.public-preview-notice .public-shell{padding-block:10px;text-align:center}
 .public-recovery{padding-block:100px 115px;min-height:410px;max-width:760px}
 .public-recovery-icon{display:grid;place-items:center;background:var(--lavender);color:var(--primary);width:70px;height:70px;border-radius:18px;margin-bottom:22px}
 .public-recovery h1{font-size:clamp(45px,5.7vw,72px);line-height:1.06;letter-spacing:-.06em;font-weight:790}
@@ -176,4 +174,8 @@ html[data-public-theme="dark"] .theme-toggle .theme-sun{display:block}
 .public-recovery button{cursor:pointer}
 .nav-trigger[aria-current=page],.nav-dropdown a[aria-current=page],.mobile-nav a[aria-current=page]{color:var(--primary);font-weight:750}
 .nav-dropdown a[aria-current=page]{background:var(--lavender)}
-@media(max-width:480px){.public-recovery{padding-block:55px 70px;min-height:320px}.public-preview-notice{font-size:12px}}
+@media(max-width:480px){.public-recovery{padding-block:55px 70px;min-height:320px}}
+
+.nav-login{font-size:14px;font-weight:720;color:var(--ink);min-height:44px;display:flex;align-items:center;padding-inline:5px;white-space:nowrap}.nav-login:hover{color:var(--primary)}
+.mobile-auth-actions{display:grid;grid-column:1/-1;grid-template-columns:1fr 1fr;gap:10px}.mobile-nav .mobile-auth-actions .button{display:flex;font-weight:750;white-space:nowrap}.mobile-nav .mobile-auth-actions .button-primary{color:#fff}
+@media(min-width:821px) and (max-width:1000px){.nav-inner{gap:12px}.desktop-nav{gap:14px}.nav-end{gap:8px}.nav-actions{gap:9px}.nav-actions .button-compact{padding-inline:11px}.brand-wordmark{font-size:25px}.public-shell.nav-inner{width:calc(100% - 36px)}}
